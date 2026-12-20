@@ -1,0 +1,13 @@
+{
+  "title": "101 Formulaic Alphas",
+  "claims": [
+    {
+      "name": "Alpha 006",
+      "formula": "-corr(open, volume, 10)",
+      "direction": 1,
+      "source": "https://arxiv.org/abs/1601.00991 · p.8 · Alpha#6",
+      "evidence": "(-1 * correlation(open, volume, 10))",
+      "target": null
+    }
+  ]
+}
