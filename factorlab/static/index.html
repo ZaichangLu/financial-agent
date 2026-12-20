@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FactorLab · 因子研究台</title>
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header><div class="nav shell">
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#124f43"/><path fill="#c7f59f" d="M7 10 19 6l8 4-12 4zM7 16l8 4 12-4v-3l-12 4-8-4zM7 22l8 4 12-4v-3l-12 4-8-4z"/></svg>FactorLab</div>
+  <nav id="tabs"><button data-view="all" class="active">研究台</button><button data-view="accepted">因子库</button><button data-view="mix">组合研究</button></nav>
+  <div class="spacer"></div><span id="mode" class="chip"></span>
+  <button id="setup">实验设置</button><button id="add" class="primary">＋ 导入资料</button>
+</div></header>
+<main class="shell">
+  <div id="heading"></div>
+  <div class="columns"><section id="desk"></section>
+  <aside class="card">
+    <div class="row chathead"><h2><span class="star">✳</span> 研究助手</h2><span id="ai" class="muted"></span></div>
+    <div id="messages" aria-live="polite"></div>
+    <div id="suggest"></div>
+    <form id="ask"><textarea rows="2" name="question" maxlength="1500" placeholder="询问因子表现或组合逻辑…" aria-label="询问研究助手" required></textarea>
+      <button class="primary" aria-label="发送">↑</button>
+    </form>
+    <small id="context"></small>
+  </aside></div>
+  <footer>研究用途 · 按当前样本与预设规则筛选，无法证明未来收益。实验日志与原文快照保存在本地。</footer>
+</main>
+<dialog id="modal"><div class="row"><h2 id="mtitle"></h2><button id="close" aria-label="关闭">×</button></div><form id="editor"></form></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
